@@ -1,0 +1,8 @@
+pandas 
+numpy
+ipykernel
+pip
+fastapi
+uvicorn
+python-multipart
+jinja2
